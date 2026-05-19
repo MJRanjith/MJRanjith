@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi there 👋 Passionate DevOps Engineer & Educator dedicated to simplifying Cloud technologies
+
+
 
 <!--
 
