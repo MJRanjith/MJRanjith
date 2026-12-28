@@ -1,4 +1,4 @@
-## Hi there 👋 Passionate DevOps Engineer & Educator dedicated to simplifying Cloud technologies
+## Hi there 👋 Passionate Software Engineer & Educator dedicated to simplifying Cloud technologies
 
 
 
